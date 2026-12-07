@@ -1,0 +1,15 @@
+
+# Java / Maven build files
+target/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+target/
+.DS_Store
+.idea/
+.vscode/
